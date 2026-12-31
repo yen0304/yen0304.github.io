@@ -5,7 +5,7 @@ export default function ToolList({ projects, as: H = "h3" }: { projects: Project
     <ul className="tool-list">
       {projects.map((p) => (
         <li key={p.name}>
-          <H><a href={p.repo}>{p.name}</a></H>
+          <H>{p.repo ? <a href={p.repo}>{p.name}</a> : p.name}</H>
           <p>{p.summary}</p>
           <p className="where">
             {p.stack}

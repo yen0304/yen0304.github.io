@@ -11,7 +11,8 @@ export type Project = {
   name: string;
   summary: string;
   stack: string;
-  repo: string;
+  /** 對外打得開才填；沒有就只列文字 */
+  repo?: string;
   links?: { label: string; href: string }[];
 };
 
@@ -20,15 +21,12 @@ export const projects: Project[] = [
   {
     name: "pretok",
     summary: "多國語言輸入的前處理工具。文字送進模型之前，先翻成它擅長的語言。模型不用換，也不用重新訓練。",
-    stack: "Python",
-    repo: "https://github.com/yen0304/pretok",
+    stack: "Python · 原始碼目前沒有公開",
   },
   {
     name: "Agent-ROI",
     summary: "AI 用量統計工具。讀電腦裡 Claude Code、Codex、Copilot、Cursor 留下的紀錄，按主題算出每件事用掉多少 token。",
-    stack: "Python · PyPI",
-    repo: "https://github.com/Agent-ROI/agent-roi",
-    links: [{ label: "PyPI", href: "https://pypi.org/project/agent-roi-tracker/" }],
+    stack: "Python · 原始碼目前沒有公開",
   },
   {
     name: "xlex",
