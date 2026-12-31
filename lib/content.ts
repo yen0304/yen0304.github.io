@@ -9,6 +9,8 @@ export type Entry = {
   title: string;
   description: string;
   date: string;
+  /** 同一天有多篇時的順序，小的在前；沒寫就是 0 */
+  order: number;
   tags: string[];
   cover?: string;
   draft: boolean;
@@ -39,6 +41,7 @@ function load(kind: Kind): Entry[] {
         title: String(data.title ?? file),
         description: String(data.description ?? ""),
         date: data.date instanceof Date ? data.date.toISOString().slice(0, 10) : String(data.date ?? ""),
+        order: Number(data.order ?? 0),
         tags,
         cover: data.cover || undefined,
         draft: Boolean(data.draft),
@@ -49,7 +52,7 @@ function load(kind: Kind): Entry[] {
         readingMinutes: Math.max(1, Math.round(chars / 400)),
       } satisfies Entry;
     })
-    .sort((a, b) => b.date.localeCompare(a.date));
+    .sort((a, b) => b.date.localeCompare(a.date) || a.order - b.order);
 }
 
 /** 會出現在列表上的文章（排除草稿與重複的舊文） */

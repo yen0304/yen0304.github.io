@@ -18,6 +18,7 @@ Next.js（App Router，`output: "export"` 靜態輸出），推到 `main` 後由
   ---
   ```
 
+- 同一天發好幾篇時，可以加 `order: 1`、`order: 2` 指定順序，小的在前；平常不用寫。
 - 新寫的文章一律先設 `draft: true`，除非我說要直接發布。
 - 內文用 GitHub 風格 Markdown：支援表格、`$行內數學$`、`$$獨立數學式$$`（KaTeX）、程式碼區塊（記得標語言，例如 ```python）。
 - 不要在內文開頭再寫一個 `# 標題`，頁面會自動顯示 frontmatter 的 title。章節從 `##` 開始。
