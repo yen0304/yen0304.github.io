@@ -1,8 +1,8 @@
 export const site = {
   name: "顏承恩 Yen",
-  title: "Yen 的筆記本",
+  title: "顏承恩 Yen",
   url: "https://yen0304.github.io",
-  description: "研究大型語言模型的潛在推理（latent reasoning），順手做給 AI agent 用的開發工具。",
+  description: "後端／全端工程師，2022 年起在大型企業做內部系統。工作經歷、做過的系統和架構圖。",
   email: "asce55123@gmail.com",
   github: "https://github.com/yen0304",
 };
@@ -19,33 +19,33 @@ export type Project = {
 export const projects: Project[] = [
   {
     name: "pretok",
-    summary: "在 tokenize 之前先把輸入翻成模型擅長的語言，讓任何文字 LLM 都能吃多國語言，不用改模型或 tokenizer。",
+    summary: "多國語言輸入的前處理工具。文字送進模型之前，先翻成它擅長的語言。模型不用換，也不用重新訓練。",
     stack: "Python",
     repo: "https://github.com/yen0304/pretok",
   },
   {
     name: "Agent-ROI",
-    summary: "讀取 Claude Code、Codex、Copilot、Cursor 等工具的本機紀錄，按主題統計每件事燒了多少 token、值不值得。",
+    summary: "AI 用量統計工具。讀電腦裡 Claude Code、Codex、Copilot、Cursor 留下的紀錄，按主題算出每件事用掉多少 token。",
     stack: "Python · PyPI",
     repo: "https://github.com/Agent-ROI/agent-roi",
     links: [{ label: "PyPI", href: "https://pypi.org/project/agent-roi-tracker/" }],
   },
   {
     name: "xlex",
-    summary: "給 AI agent 用的 Excel 命令列工具，讓 coding agent 能讀寫、排版、轉換 .xlsx 檔。",
+    summary: "給 AI agent 用的 Excel 命令列工具，能讀寫、排版、轉換 .xlsx，不必另外開 Excel。",
     stack: "Rust",
     repo: "https://github.com/yen0304/xlex",
   },
   {
     name: "Skill Dock",
-    summary: "VS Code / Cursor 擴充套件，跨專案瀏覽、建立、匯入 agent skills，支援多種 AI 助手格式。",
+    summary: "VS Code 和 Cursor 的擴充套件。跨專案瀏覽、建立、匯入 agent skill，不必每個專案各存一份。",
     stack: "TypeScript · VS Code",
     repo: "https://github.com/yen0304/Skill-Dock",
     links: [{ label: "Marketplace", href: "https://marketplace.visualstudio.com/items?itemName=skill-dock.skill-dock" }],
   },
   {
     name: "NestJS Starter Kit",
-    summary: "NestJS + Prisma 的專案起手式，TypeScript strict、測試覆蓋率 100%、CI/CD 全套。",
+    summary: "NestJS 加 Prisma 的起手式，嚴格型別、測試和 CI/CD 都先接好。",
     stack: "TypeScript · NestJS",
     repo: "https://github.com/yen0304/nestjs-starter-kit",
   },

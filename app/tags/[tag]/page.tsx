@@ -18,7 +18,7 @@ export default async function Tag({ params }: P) {
   const posts = list("posts").filter((e) => e.tags.includes(tag));
   const archive = list("archive").filter((e) => e.tags.includes(tag));
   return (
-    <section className="page">
+    <section className="page tag-page">
       <h1>#{tag}</h1>
       {posts.length > 0 && <PostList entries={posts} base="/blog" />}
       {archive.length > 0 && (

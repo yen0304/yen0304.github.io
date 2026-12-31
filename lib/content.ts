@@ -20,7 +20,8 @@ export type Entry = {
 };
 
 const root = path.join(process.cwd(), "content");
-const showDrafts = process.env.NODE_ENV !== "production";
+// SHOW_DRAFTS=1 npm run build：預覽用，把草稿也輸出。正式部署不設，草稿不會上線
+const showDrafts = process.env.NODE_ENV !== "production" || process.env.SHOW_DRAFTS === "1";
 
 function load(kind: Kind): Entry[] {
   const dir = path.join(root, kind);

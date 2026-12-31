@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Entry } from "@/lib/content";
+import Title from "./Title";
 import { render } from "@/lib/markdown";
 
 export default async function Article({ entry, notice }: { entry: Entry; notice?: React.ReactNode }) {
@@ -7,7 +8,7 @@ export default async function Article({ entry, notice }: { entry: Entry; notice?
   return (
     <article className="article">
       <header>
-        <h1>{entry.title}</h1>
+        <h1><Title>{entry.title}</Title></h1>
         <p className="meta">
           <time dateTime={entry.date}>{entry.date}</time>
           <span>約 {entry.readingMinutes} 分鐘</span>

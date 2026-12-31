@@ -10,7 +10,7 @@ export default function Archive() {
     <section className="page">
       <h1>舊文封存</h1>
       <p className="intro">
-        2021 到 2022 年當後端工程師時寫的學習筆記：Spring Boot、Spring Security、Docker、SQL、Git。內容保留原樣沒有更新，部分觀念（特別是 Spring Security 那幾篇）現在看來不太正確，參考時請斟酌。</p>
+        2021 到 2022 年學後端時寫的筆記：Java 後端、Docker、SQL、Git。內容保留原樣沒有更新，部分觀念（特別是 Spring Security 那幾篇）現在看來不太正確，參考時請斟酌。</p>
       {groups.map(([year, entries]) => (
         <div className="year" key={year}>
           <h2>{year}</h2>

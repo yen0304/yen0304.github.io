@@ -26,7 +26,7 @@ const processor = unified()
   .use(rehypeSlug)
   .use(rehypeKatex)
   .use(rehypePrettyCode, {
-    theme: { light: "github-light", dark: "github-dark-dimmed" },
+    theme: { light: "github-light-high-contrast", dark: "github-dark-dimmed" },
     keepBackground: false,
     defaultLang: { block: "plaintext" },
     onVisitHighlightedLine() {},

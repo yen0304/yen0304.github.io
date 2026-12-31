@@ -14,6 +14,8 @@ const redirects = {
   "/tags/": "/archive/",
   "/search/": "/archive/",
   "/page/": "/archive/",
+  // 舊筆記內文用的是更早的短網址
+  "/p/spring-boot-管理會員資料一-會員創建/": "/archive/2021-08-20-spring-boot-crud-create/",
 };
 for (let i = 1; i <= 6; i++) {
   redirects[`/page/${i}/`] = "/archive/";
