@@ -99,7 +99,7 @@ body:has(.on-plate) .site-header :focus-visible,
 .exp > header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 2rem; margin-bottom: 1.5rem; }
 .yr { display: grid; grid-template-columns: 8rem minmax(0, 1fr); border-top: 1px solid var(--ink); }
 .yr h3 { padding-top: 0.8rem; font-size: 1.1875rem; font-variant-numeric: tabular-nums; line-height: 1.5; }
-.yr article { padding: 0.8rem 0; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); gap: 0 var(--gap); }
+.yr article { padding: 0.8rem 0; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); grid-template-rows: auto 1fr; gap: 0 var(--gap); }
 .yr article + article { border-top: 1px solid var(--rule); }
 .yr h4 { font-size: var(--t-body); line-height: 1.6; }
 .yr .role { grid-column: 1; line-height: 1.6; }
@@ -381,7 +381,7 @@ body:has(.on-plate) .site-header :focus-visible,
   @page { size: A4; margin: 12mm 15mm; }
   html { font-size: 9pt; }
   :root { --t-body: 1rem; --t-sm: 1rem; --t-h2: 1.2rem; --t-h3: 1rem; --pad: 0px; --gap: 1.5rem; --section: 0px; --muted: #333; --rule: #bbb; --ink: #000; --paper: #fff; }
-  body { line-height: 1.5; }
+  body { line-height: 1.43; }
   .site-header, .site-footer, .skip, .end, .cv :is(.dia, .plate, .legend, .writing, .small), .cv :is(.lead-work, .works, .projects) .line, .cv .works > header { display: none !important; }
   .print-only { display: block; }
   .cv, .cv * { background: none !important; color: #000 !important; }
@@ -401,16 +401,16 @@ body:has(.on-plate) .site-header :focus-visible,
   .cv-name { display: flex; align-items: baseline; gap: 1rem; }
   .cv-name h1 { font-size: 2.2rem; margin: 0; line-height: 1.2; }
   .cv-name p { font-size: 1.2rem; margin: 0; }
-  .cv-intro { font-size: 1rem; line-height: 1.5; gap: 0.1rem; margin-top: 0.35rem; }
+  .cv-intro { font-size: 1rem; line-height: 1.43; gap: 0.1rem; margin-top: 0.35rem; }
   .yr { grid-template-columns: 3.5rem minmax(0, 1fr); border: 0; break-inside: avoid; }
-  .yr h3, .yr article { padding: 0.12rem 0; line-height: 1.5; }
+  .yr h3, .yr article { padding: 0.12rem 0; line-height: 1.43; }
   .yr article { display: block; border: 0 !important; }
-  .yr h4 { font-size: 1rem; line-height: 1.5; }
+  .yr h4 { font-size: 1rem; line-height: 1.43; }
   .yr :is(h4, .role) { display: inline; }
   .yr .role { margin-left: 0.8em; }
-  .points { max-width: none; margin: 0 !important; }
+  .points { max-width: none; margin: 0 !important; line-height: 1.43; }
   .cv .edu dl > div { grid-template-columns: 13rem minmax(0, 1fr); padding: 0.05rem 0; border: 0; }
-  .cv .cv-skills { margin-top: 0.5rem; border-top: 0.75pt solid #000; padding-top: 0.35rem; line-height: 1.5; gap: 0; font-size: 1rem; }
+  .cv .cv-skills { margin-top: 0.5rem; border-top: 0.75pt solid #000; padding-top: 0.35rem; line-height: 1.43; gap: 0; font-size: 1rem; }
   .cv-skills > div { grid-template-columns: 7rem minmax(0, 1fr); }
   .cv-skills dt { font-weight: 600; }
   .edu dd span { display: inline; margin-left: 0.5em; }

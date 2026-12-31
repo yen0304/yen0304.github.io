@@ -4,14 +4,14 @@ export type Year = { year: string; tone: string; jobs: Job[] };
 
 export const intro = [
   "軟體工程師，2022 年 3 月起在一家大型企業做內部系統，現職。主力是後端，也寫前端、顧上線流程和雲端環境。",
-  "2026 年替部門架設並營運 AI agent 平台，執行雲端搬遷，也交辦 AI 升級舊系統並負責驗收。",
+  "2026 年替部門架設並營運 AI agent 平台，執行雲端搬遷，也交辦 AI 升級舊系統，要求檢查全過才算完成。",
 ];
 
 export const skills = [
   { kind: "語言", items: "TypeScript、JavaScript、Python、SQL" },
   { kind: "框架", items: "Node.js、NestJS、React" },
   { kind: "資料庫", items: "PostgreSQL、SQL Server" },
-  { kind: "部署與雲端", items: "Docker、Kubernetes、Terraform、Argo CD、GitLab CI" },
+  { kind: "部署與雲端", items: "Docker、Kubernetes、Azure、Terraform、Argo CD、GitLab CI" },
   { kind: "AI 應用", items: "RAG、MCP" },
 ];
 
@@ -35,8 +35,14 @@ export const years: Year[] = [
       {
         what: "舊系統升級",
         when: "11 月起",
-        role: "交辦與驗收，程式大多由 AI 寫",
-        points: ["18 萬行後端升到 Node.js 22 和 TypeScript，83 項自動檢查全過，目前在測試環境。"],
+        role: "交辦，要求檢查全過才算完成，程式大多由 AI 寫",
+        points: ["18 萬行後端升到 Node.js 22 和 TypeScript，八十多項自動檢查全過，目前只到測試環境。"],
+      },
+      {
+        what: "排程系統的開發與維運",
+        when: "2025 年 10 月起",
+        role: "主要開發",
+        points: ["在既有的 Node.js 排程系統上，做下載重試、告警彙總和資料同步。"],
       },
     ],
   },
@@ -48,13 +54,19 @@ export const years: Year[] = [
         what: "營運監控平台",
         when: "2024 年 9 月起",
         role: "建立專案，之後多人共同開發",
-        points: ["「今天算不算上班」原本七個服務各自判斷，我收成同一份行事曆。"],
+        points: ["七個指標服務共用的假日清單分不出補班日，我改成一份行事曆，假日一改就重算受影響的預測。也修好跨年、月初是週日、排程跨月的日期錯誤，補上測試。"],
       },
       {
         what: "倉儲物流模擬工具",
         when: "7 月至 9 月",
         role: "起頭，主要開發之一",
         points: ["用 Python 和 OR-Tools 試算人力配置，我寫求解、文字轉 SQL 和快取。只到測試環境。"],
+      },
+      {
+        what: "資料庫程式版控工具",
+        when: "10 月起",
+        role: "起頭，主要開發之一",
+        points: ["把 PostgreSQL 和 SQL Server 的預存程序、檢視表和函式納入版控。"],
       },
     ],
   },
@@ -91,7 +103,7 @@ export const years: Year[] = [
   {
     year: "2022",
     tone: "blue",
-    jobs: [{ what: "資料庫開發", when: "3 月到職", role: "軟體工程師", points: ["寫檢視表、預存程序和資料同步。"] }],
+    jobs: [{ what: "資料庫開發", when: "下半年起", role: "軟體工程師", points: ["寫檢視表、預存程序和資料同步。"] }],
   },
 ];
 
